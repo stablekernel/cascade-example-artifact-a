@@ -2,8 +2,8 @@ ci:
   config:
     schema_version: 1
     trunk_branch: main
-    cli_version: v1.1.4-rc.1
-    cli_version_sha: 48a27bb57b6efe39d06e3ce3fec92f9e09a2d97d
+    cli_version: v1.1.4-rc.2
+    cli_version_sha: d0d4b8e598dd5f8bf32d68e648217d9b52aae9eb
     state_token: ${{ secrets.CASCADE_STATE_TOKEN }}
     manifest_file: .github/manifest.yaml
     manifest_key: ci
@@ -22,6 +22,6 @@ ci:
   state:
     prerelease:
       sha: 2e007c7e26ba0249f5b8a291939c91979b8f56a0
-      version: v0.1.0-rc.1
+      version: v1.1.4-rc.2
       committed_at: "2026-12-03T06:51:56Z"
       committed_by: joshua-temple
