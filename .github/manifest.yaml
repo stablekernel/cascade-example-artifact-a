@@ -21,7 +21,7 @@ ci:
       environment: staging
   state:
     prerelease:
-      sha: 7891404d041810cffab7dbe4c8c742170251f015
-      version: v0.1.0-rc.0
-      committed_at: "2026-12-09T07:19:25Z"
+      sha: df975be5a916f358b914dc9033aaab2cac28e925
+      version: v0.1.0-rc.1
+      committed_at: "2026-12-10T06:46:31Z"
       committed_by: joshua-temple
