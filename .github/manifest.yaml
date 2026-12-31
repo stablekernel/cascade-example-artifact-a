@@ -21,12 +21,12 @@ ci:
       environment: staging
   state:
     prerelease:
-      sha: 2e6dfd789b6fe45351798732628c55a704147b06
-      version: v0.1.0-rc.7
-      committed_at: "2026-12-30T06:39:47Z"
+      sha: 6ece84fbe1db57d1e184bd8c3b4e5e4406ac19b0
+      version: v0.1.0-rc.8
+      committed_at: "2026-12-31T06:40:45Z"
       committed_by: joshua-temple
       builds:
         shared:
-          sha: 2e6dfd789b6fe45351798732628c55a704147b06
-          successful_sha: 2e6dfd789b6fe45351798732628c55a704147b06
-          artifact_id: artifact-a-2e6dfd789b6fe45351798732628c55a704147b06
+          sha: 6ece84fbe1db57d1e184bd8c3b4e5e4406ac19b0
+          successful_sha: 6ece84fbe1db57d1e184bd8c3b4e5e4406ac19b0
+          artifact_id: artifact-a-6ece84fbe1db57d1e184bd8c3b4e5e4406ac19b0
